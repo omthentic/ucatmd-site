@@ -1,0 +1,3 @@
+# Not open to search engines yet (the launch gate).
+User-agent: *
+Disallow: /
