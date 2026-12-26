@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 405" fill="none">
+  <!-- The mountain path from Shanaka's sign-in page, with the clouds, stars and signpost from the Today card (study-trail.svg). -->
+  <defs>
+    <g id="pine">
+      <path d="M-2 0V-21H2V0Z" fill="currentColor"/>
+      <path d="M0-93L15-51L9-52L23-26L15-29L28-6H-28L-15-29L-23-26L-9-52L-15-51Z" fill="currentColor"/>
+    </g>
+    <g id="grove">
+      <use href="#pine" transform="translate(0 -1) scale(.7)"/>
+      <use href="#pine" transform="translate(24 3)"/>
+      <use href="#pine" transform="translate(44) scale(.5)"/>
+    </g>
+  </defs>
+  <g fill="#85c2a9" opacity=".75">
+    <circle cx="612" cy="36" r="1.6"/><circle cx="560" cy="84" r="1.2"/><circle cx="300" cy="62" r="1.5"/><circle cx="112" cy="88" r="1.3"/><circle cx="650" cy="98" r="1.2"/>
+    <path d="M590 60l1.8 6 6 1.8-6 1.8-1.8 6-1.8-6-6-1.8 6-1.8zM262 92l1.3 4.4 4.4 1.3-4.4 1.3-1.3 4.4-1.3-4.4-4.4-1.3 4.4-1.3zM44 82l1.3 4.4 4.4 1.3-4.4 1.3-1.3 4.4-1.3-4.4-4.4-1.3 4.4-1.3z"/>
+  </g>
+  <circle cx="442" cy="157" r="112" fill="#fcd584" opacity=".09"/>
+  <circle cx="442" cy="157" r="93" fill="#fcd584" opacity=".13"/>
+  <circle cx="442" cy="157" r="74" fill="#ffe09a"/>
+  <g fill="#fceabe">
+    <path transform="translate(-28 -27)" d="M494 139q10-7 20-6 6-11 19-9 13-21 33-10 12 6 13 15 13-3 25 10z"/>
+    <path transform="translate(20 -22)" d="M318 160q4-4 17-6 7-18 24-10 13-16 29-3 11 1 13 12 16 0 21 7z"/>
+  </g>
+  <path transform="translate(-6 16)" d="M143 105q9-6 17 2 3-11 16-12m34-26q10-4 16 5 6-11 17-9m-41 68q8-4 14 3 3-8 13-9" stroke="#bce0ca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M0 177L76 128L172 185L301 104L429 185L572 115L680 159V405H0Z" fill="#77a88e"/>
+  <path d="M0 206L63 179L135 223L254 181L302 195L438 147L524 187L680 116V405H0Z" fill="#a9d1ad"/>
+  <path d="M0 194Q127 172 303 235T680 191V405H0Z" fill="#629977"/>
+  <g color="#498265">
+    <use href="#grove" transform="translate(602 197) scale(.48)"/>
+    <use href="#grove" transform="translate(493 225) scale(.32)"/>
+  </g>
+  <path d="M0 312Q219 307 375 262T680 171V405H0Z" fill="#498265"/>
+  <g color="#31684f">
+    <use href="#grove" transform="translate(74 252) scale(.79)"/>
+    <use href="#grove" transform="translate(168 266) scale(.55)"/>
+    <use href="#grove" transform="translate(18 252) scale(.53)"/>
+  </g>
+  <path d="M0 222Q187 241 354 285T680 319V405H0Z" fill="#31684f"/>
+  <path d="M0 374C249 371 352 318 539 268Q629 238 680 242V405H0Z" fill="#22573f"/>
+  <path d="M382 259C256 274 607 268 429 313C344 337 199 348 389 405H245C138 345 350 316 420 305C594 273 220 271 382 259Z" fill="#f9df9d"/>
+  <path d="M262 293l1 33" stroke="#533f2c" stroke-width="3.6"/>
+  <path d="M248 293l26-1.500 7.500 5.700-7.500 6-26 1.500z" fill="#fac16f"/>
+  <g color="#163e32">
+    <use href="#grove" transform="translate(536 331) scale(1.1)"/>
+    <use href="#grove" transform="translate(608 344) scale(1.8)"/>
+    <use href="#grove" transform="translate(48 346) scale(1.35)"/>
+    <use href="#pine" transform="translate(126 370) scale(.8)"/>
+  </g>
+  <path d="M0 310Q104 306 202 405H0ZM409 405Q564 320 680 312V405Z" fill="#163e32"/>
+</svg>

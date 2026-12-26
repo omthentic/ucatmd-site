@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 420 300">
+  <defs>
+    <path id="pine" d="M0 0 -5 17 -2 16 -10 30 -5 29 -16 47 -9 45 -21 61 -14 59 -27 78 -18 76 -33 96 -3 92 -3 110 3 110 3 92 32 96 18 76 26 78 13 59 20 61 9 45 16 47 6 29 10 30 3 16 6 17Z"/>
+    <path id="tuft" d="M0 0q-3-6-7-10 6 1 8 7 2-7 7-11L4 0z"/>
+    <path id="bird" d="M0 0q7-1 11 5 2-6 9-8" fill="none" stroke="#e1edcf" stroke-width="1.6" stroke-linecap="round"/>
+  </defs>
+  <g fill="#85c2a9" opacity=".75">
+    <circle cx="153" cy="50" r="1.5"/><circle cx="208" cy="23" r="1"/><circle cx="377" cy="54" r="1.6"/>
+    <circle cx="116" cy="108" r="1"/><circle cx="354" cy="23" r="1"/><circle cx="258" cy="59" r="1"/>
+    <path d="M175 76l1.8 6 6 1.8-6 1.8-1.8 6-1.8-6-6-1.8 6-1.8zm200 6 1 4 4 1-4 1-1 4-1-4-4-1 4-1zM116 58l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>
+  </g>
+  <circle cx="298" cy="107" r="68" fill="#fcd584" opacity=".09"/>
+  <circle cx="298" cy="107" r="56" fill="#fcd584" opacity=".13"/>
+  <circle cx="298" cy="107" r="45" fill="#ffd080"/>
+  <g fill="#fceabe">
+    <path d="M328 96q7-5 14-4 4-8 13-6 9-15 23-7 8 4 9 10 9-2 17 7z"/>
+    <path d="M211 114q3-3 12-4 5-13 17-7 9-11 20-2 8 1 9 8 11 0 15 5z"/>
+  </g>
+  <use xlink:href="#bird" transform="translate(218 71) scale(.86)"/>
+  <use xlink:href="#bird" transform="translate(201 57) rotate(7) scale(.65)"/>
+  <use xlink:href="#bird" transform="translate(234 51) scale(.45)"/>
+  <path d="M77 225 132 170 156 165 187 140 205 145 237 123 265 148 294 132 318 137 358 101 376 113 393 109 420 93V300H77Z" fill="#73b3a1"/>
+  <path d="M150 233 239 135 252 140 271 119 288 135 297 129 338 170 374 132 392 133 420 116V300H150Z" fill="#478f80"/>
+  <path d="m239 135 13 5 19-21 17 16 9-6 25 25-22-13-6 7-19-15-12 14-7-1-24 12z" fill="#b6d3ac"/>
+  <path d="M65 259Q134 108 212 161T348 176L420 144V300H65Z" fill="#306f60"/>
+  <path d="M80 262Q195 200 243 205C296 209 372 122 420 148V300H80Z" fill="#86b477"/>
+  <path d="M420 165C350 132 299 218 224 221L168 300H420Z" fill="#548e62"/>
+  <g fill="#285c4a">
+    <use xlink:href="#pine" transform="translate(348 119) scale(.47)"/><use xlink:href="#pine" transform="translate(369 113) scale(.57)"/><use xlink:href="#pine" transform="translate(336 148) scale(.27)"/>
+  </g>
+  <path d="M57 285Q163 196 268 205T420 250V300H57Z" fill="#80b278"/>
+  <path d="M420 187Q344 194 260 235T45 293L0 300H420Z" fill="#3d7b57"/>
+  <path d="M263 205c38-13 48-20 24-20-11-1-6-5 12-10 20-5 40-10 48-17-8 11-67 22-57 24 35 1 28 12-10 24-32 11-76 18-57 23 35 9 146-14 134 11-8 17-110 21-123 60h-69c40-49 190-49 164-60-15-6-126 11-125-9 0-12 34-17 59-26Z" fill="#f4d78e"/>
+  <g fill="#164938">
+    <use xlink:href="#pine" transform="translate(196 167) scale(.55)"/>
+    <use xlink:href="#pine" transform="translate(168 150) scale(.88)"/>
+    <use xlink:href="#pine" transform="translate(145 195) scale(.55)"/>
+    <use xlink:href="#pine" transform="translate(394 100) scale(1.28)"/>
+    <use xlink:href="#pine" transform="translate(360 163) scale(.72)"/>
+    <use xlink:href="#pine" transform="translate(320 174) scale(.38)"/>
+    <use xlink:href="#pine" transform="translate(304 193) scale(.3)"/>
+  </g>
+  <path d="M0 300q94-27 157-90l17 9 50 29q-75 3-114 52Z" fill="#225e48"/>
+  <g fill="#0c362f">
+    <path d="M0 300q93-45 155-27l25 5-36 22zm277 0q63-34 88-74l55-15v89z"/>
+    <use xlink:href="#pine" transform="translate(130 175) scale(1.16)"/>
+    <use xlink:href="#pine" transform="translate(91 225) scale(.68)"/>
+    <use xlink:href="#pine" transform="translate(408 127) scale(1.65)"/>
+    <use xlink:href="#pine" transform="translate(369 185) scale(.86)"/>
+    <use xlink:href="#tuft" x="330" y="273"/><use xlink:href="#tuft" x="154" y="279"/>
+  </g>
+  <g fill="#b6d786"><use xlink:href="#tuft" transform="translate(254 272) scale(.68)"/><use xlink:href="#tuft" transform="translate(229 258) scale(.5)"/><use xlink:href="#tuft" transform="translate(310 225) scale(.5)"/></g>
+  <path d="m262 199 1 24" stroke="#533f2c" stroke-width="3"/>
+  <path fill="#fac16f" d="m253 199 19-1 5 4-5 4-19 1z"/>
+</svg>
